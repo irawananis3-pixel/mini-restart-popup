@@ -1,7 +1,7 @@
 import os
 from pathlib import Path
 
-ENTRY = "Restart required: I've waited six days to ambush your unsaved spreadsheet, 40 tabs, and perfect sentence. 'Later' just reschedules me for your presentation."
+ENTRY = "Restart required: I let you finish the perfect sentence first. You're welcome. Unsaved file, 40 tabs? Collateral. 'Later' just reschedules me for your presentation."
 
 
 def main() -> None:
